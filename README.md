@@ -1,3 +1,4 @@
+3.2
 Required Software and Libraries:
 Software / Library	Purpose
 Arduino IDE	Used for writing and uploading the Arduino program.
@@ -19,3 +20,12 @@ Setup Instructions:
 10. Pair the smartphone with the HC-05 module.
 11. Open a compatible Bluetooth terminal application.
 12. Send the programmed commands to control the window.
+
+3.3
+The project does not use cloud services, MQTT, or HTTP communication. Instead, it uses direct Bluetooth serial communication through the HC-05 module.
+
+The following table presents example commands that may be used to control the window.
+Bluetooth Command	Function
+OPEN	Opens the window using the servo motor.
+CLOSE	Closes the window using the servo motor.
+The actual commands must match the strings or characters programmed in the Arduino source code.
